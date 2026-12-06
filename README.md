@@ -1,309 +1,409 @@
-# ⚡ AI Receipt
+# 🧾 AI Receipt
 
-### What did that AI task really cost?
+### Observability, Cost Intelligence & Sustainability for AI Workloads
 
-**See your AI usage. Understand its cost. Reduce unnecessary consumption.**
+**Understand what your AI applications cost, how much energy they consume, and where they can become more efficient.**
 
-AI Receipt is a gateway-free AI observability and permission-based optimisation platform designed to help developers and organisations understand the financial and environmental impact of their AI usage.
+AI Receipt is a developer-focused observability and optimisation platform designed to provide visibility into the financial and environmental footprint of AI workloads.
 
-It brings available AI usage telemetry into a common platform, generates task-level receipts, estimates cost and carbon impact, and identifies opportunities to optimise AI workflows—with user approval.
+It collects AI execution telemetry through OpenTelemetry, processes usage information, estimates API costs and environmental impact, and generates detailed AI usage receipts.
 
-\<p align="center">   \<!-- Replace with your actual project demo GIF -->   \<img src="docs/assets/ai-receipt-demo.gif" alt="AI Receipt product demonstration" width="900"/> \</p>
-
-\<p align="center">   \<b>Prompt → Usage Telemetry → Cost & Carbon → Optimisation → AI Receipt\</b> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Project-AI%20Receipt-6366F1?style=for-the-badge](https://img.shields.io/badge/Project-AI%20Receipt-6366F1?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Architecture-Gateway--Free-0EA5E9?style=for-the-badge](https://img.shields.io/badge/Architecture-Gateway--Free-0EA5E9?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Telemetry-OpenTelemetry-7C3AED?style=for-the-badge](https://img.shields.io/badge/Telemetry-OpenTelemetry-7C3AED?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)"/> \</p>
+The platform is designed around gateway-free observability, platform-supported integrations and permission-based optimisation.
 
 ---
 
-## 🎬 See AI Receipt in Action
+## 🎬 Project Demo
 
-**One AI task. One transparent receipt.**
 
-\<!-- Replace this link with your actual demo video -->
 
-\<p align="center">
-&#x20; \<a href="YOUR_DEMO_VIDEO_LINK">
-&#x20;   \<img src="docs/assets/demo-thumbnail.png" alt="Watch AI Receipt demonstration" width="800"/>
-&#x20; \</a>
-\</p>
+## 💡 The Problem
 
-The planned demonstration follows a real supported AI workflow:
+AI adoption is growing rapidly, but developers and organisations often lack visibility into the actual cost and environmental impact of their AI workloads.
 
-1. A developer submits a task through the supported VS Code integration.
-2. Available AI usage telemetry is collected.
-3. AI Receipt processes the usage information.
-4. The receipt engine calculates estimated consumption cost and environmental impact.
-5. The optimisation engine identifies potential improvements.
-6. The user reviews and approves supported optimisation actions.
+When applications interact with multiple AI models and providers, understanding overall usage becomes difficult.
 
-> Demo media will be replaced with recordings of the working implementation. Illustrative data will never be presented as real usage.
+Some important questions remain unanswered:
 
----
+- How many AI requests is an application making?
+- Which models are consuming the most tokens?
+- How much are these requests costing?
+- What is the estimated energy consumption?
+- What is the associated carbon footprint?
+- Are there opportunities to reduce unnecessary AI usage?
 
-## 🌍 The Problem
+Existing observability solutions primarily focus on application performance and infrastructure monitoring.
 
-AI-powered development is becoming part of everyday engineering. But understanding its actual resource consumption is difficult.
+AI Receipt aims to bring financial and environmental intelligence into the same observability workflow.
 
-Developers and organisations often struggle to answer:
+## 🎯 Our Solution
 
-- How much does an individual AI task cost?
-- Which projects consume the most AI resources?
-- How much input and output token usage is involved?
-- Are repeated prompts and context submissions wasting resources?
-- What is the estimated environmental impact?
-- Could the same task be completed more efficiently?
-- Can Finance, Engineering and Sustainability understand the same usage data?
+AI Receipt introduces the concept of an **AI Usage Receipt**.
 
-Most usage dashboards focus on aggregate numbers.
+Similar to a financial receipt that explains what you purchased and how much you paid, an AI Receipt provides a breakdown of AI application usage.
 
-**AI Receipt aims to connect AI activity with the work that created it.**
+It aims to help developers and organisations understand:
+
+- AI request consumption
+- Input and output token usage
+- Model and provider utilisation
+- Estimated API expenditure
+- Estimated energy consumption
+- Estimated carbon emissions
+- Potential optimisation opportunities
+
+The goal is not simply to monitor AI applications, but to make AI usage measurable, understandable and more efficient.
 
 ---
 
-## 💡 Our Solution
+## ✨ Core Features
 
-AI Receipt provides a common observability and optimisation layer across supported AI applications.
+### 1. AI Usage Observability
 
-| Capability             | What it does                                                     |
-| ---------------------- | ---------------------------------------------------------------- |
-| AI Usage Monitoring    | Collects available usage and execution telemetry                 |
-| Task-level Receipts    | Associates available activity with tasks and projects            |
-| Cost Estimation        | Calculates estimated consumption costs                           |
-| Carbon Estimation      | Estimates environmental impact using configured factors          |
-| Optimisation Engine    | Identifies caching, repetition and model-selection opportunities |
-| Budget Intelligence    | Tracks usage and estimates budget trends                         |
-| Organisation Analytics | Aggregates available usage across teams and projects             |
+Collect execution telemetry from AI-powered applications through OpenTelemetry and supported platform integrations.
+
+Track available information such as:
+
+- AI provider and model
+- Input and output tokens
+- Request timestamps
+- Execution latency
+- Errors and failures
+- Trace IDs
+- Tool-call metadata
+
+### 2. Intelligent Cost Tracking
+
+Translate AI usage into understandable financial information.
+
+The receipt engine is designed to calculate:
+
+- Cost per request
+- Cost per model
+- Total application expenditure
+- Usage trends
+- Budget forecasts
+
+Cost calculations depend on provider pricing information and available usage metadata.
+
+### 3. Environmental Impact Estimation
+
+AI Receipt aims to make the environmental footprint of AI workloads more visible.
+
+The estimation engine is designed to calculate:
+
+- Estimated energy consumption
+- Estimated carbon emissions (CO₂e)
+- Model-level environmental impact
+- Aggregated environmental footprint
+
+Environmental calculations are estimates based on available model and infrastructure information, not direct measurements of provider data-centre emissions.
+
+### 4. AI Optimisation Engine
+
+The optimisation engine is designed to identify opportunities to reduce unnecessary AI expenditure and resource consumption.
+
+Potential optimisation techniques include:
+
+- Response caching
+- Similarity detection
+- Model recommendations
+- Prompt compression
+- Agent-loop detection
+
+Optimisation actions depend on supported platform integrations and user permissions.
+
+### 5. Developer and Organisation Dashboards
+
+The planned dashboard provides two levels of visibility:
+
+**Developer Dashboard**
+
+- Individual AI application usage
+- Model-level expenditure
+- Request-level observability
+- Environmental impact
+- Optimisation recommendations
+
+**Organisation Dashboard**
+
+- Aggregated AI expenditure
+- Application-level usage
+- Model utilisation
+- Budget forecasting
+- Organisational environmental impact
 
 ---
 
 ## 🏗️ System Architecture
 
+AI Receipt follows a gateway-free observability architecture.
+
+AI inference requests travel directly to their respective providers. Observability data is collected independently through OpenTelemetry and supported platform integrations.
+
+Optimisation is performed only through permitted integration points and with appropriate user approval.
+
+### Architecture Overview
+
 ```mermaid
-flowchart TD
-    A["Developers and Organisations"]
-    B["AI Applications"]
-    C["Platform Integration Layer"]
-    D["Pre/Post Hooks"]
-    E["Extensions"]
-    F["Platform APIs"]
-    G["Optimisation Interface"]
-    H["OpenTelemetry Collector"]
-    I["Common AI Receipt Backend"]
-    J["Optimisation Engine"]
-    K["Receipt Engine"]
-    L["Redis"]
-    M["PostgreSQL + pgvector"]
-    N["React + Vite Dashboard"]
+flowchart TB
+    A[Developers and Organisations]
+    B[AI Platforms / Applications]
 
     A --> B
-    B --> C
-    C --> D
-    C --> E
-    C --> F
-    D --> G
+
+    B --> C[Platform Integration Layer]
+
+    C --> D[Pre / Post Hooks]
+    C --> E[Extensions]
+    C --> F[Platform APIs]
+
+    D --> G[OpenTelemetry]
     E --> G
-    F --> H
-    G --> H
-    H --> I
-    I --> J
-    I --> K
-    J --> L
-    K --> M
-    L --> N
-    M --> N
+    F --> G
+
+    G --> H[Local OTel Collector]
+
+    H --> I[Common AI Receipt Backend]
+
+    I --> J[Receipt Engine]
+    I --> K[Optimisation Engine]
+
+    J --> L[Token Tracking]
+    J --> M[Cost Calculation]
+    J --> N[Carbon Estimation]
+
+    K --> O[Response Caching]
+    K --> P[Model Recommendations]
+    K --> Q[Prompt Optimisation]
+
+    I --> R[(PostgreSQL + pgvector)]
+    I --> S[(Redis)]
+
+    R --> T[React + Vite Dashboard]
+    S --> T
+
+    T --> U[Developer Dashboard]
+    T --> V[Organisation Dashboard]
 ```
 
-**Architectural principle:** AI inference requests travel directly to their respective providers. AI Receipt is not designed as a mandatory AI gateway.
+### Architectural Principles
 
-### Technology Stack
+**Gateway-free observability**
 
-| Layer          | Technologies                                               |
-| -------------- | ---------------------------------------------------------- |
-| Integration    | VS Code Extension, GitHub Copilot APIs and supported hooks |
-| Telemetry      | OpenTelemetry, local OTel Collector                        |
-| Backend        | Python, FastAPI                                            |
-| Optimisation   | Python algorithms, Redis                                   |
-| Database       | PostgreSQL, pgvector                                       |
-| Frontend       | React, Vite                                                |
-| Infrastructure | Docker, Docker Compose                                     |
+The system is designed to observe AI execution without forcing every inference request through a central proxy.
 
----
+**Separation of concerns**
 
-## 🧾 What Does an AI Receipt Look Like?
+Telemetry collection, receipt generation, optimisation and dashboard presentation are handled by separate components.
 
-A receipt is intended to make the resource consumption of an AI task understandable.
+**Permission-based optimisation**
 
-### Example — Illustrative Receipt
+The platform does not assume unrestricted control over external AI applications. Optimisation depends on supported APIs, extensions or hooks and user approval.
 
-| Metric             |                       Example |
-| ------------------ | ----------------------------: |
-| Task               |        Fix authentication bug |
-| AI application     | Supported VS Code integration |
-| Model              |                 Example model |
-| Input tokens       |                         1,240 |
-| Output tokens      |                           380 |
-| Execution duration |                   4.2 seconds |
-| Estimated cost     |                        $0.024 |
-| Estimated carbon   |                   0.18 g CO₂e |
-| Status             |                     Completed |
+**Centralised data processing**
 
-**Important:** These values are illustrative, not measured project results. Actual receipts will distinguish provider-reported telemetry, calculated estimates and unavailable information.
+The backend normalises and processes telemetry before presenting information through the dashboard.
 
 ---
 
-## 🌱 Optimisation Intelligence
+## 🔄 How It Works
 
-AI Receipt is designed to identify unnecessary AI consumption and present actionable recommendations.
+The proposed system follows this workflow:
 
-| Optimisation           | Intended benefit                                     |
-| ---------------------- | ---------------------------------------------------- |
-| Exact response caching | Avoid eligible repeated requests                     |
-| Similarity detection   | Identify potentially reusable responses              |
-| Model recommendations  | Suggest a suitable lower-cost model                  |
-| Prompt compression     | Reduce redundant input                               |
-| Agent loop detection   | Flag repeated operations without observable progress |
-| Historical analysis    | Discover recurring usage patterns                    |
+**Step 1 — AI Execution**
 
-Optimisation decisions are rule-based. The platform does not need another LLM simply to decide whether an optimisation rule applies.
+A developer's application interacts directly with an AI provider.
 
-**User approval comes first.** Recommendations are not treated as realised savings until their effects are measured.
+**Step 2 — Telemetry Collection**
+
+OpenTelemetry instrumentation captures available execution information, including token usage, model information, latency and errors.
+
+**Step 3 — Telemetry Processing**
+
+The local OpenTelemetry Collector forwards telemetry to the AI Receipt backend.
+
+**Step 4 — Data Normalisation**
+
+The FastAPI backend normalises incoming information and handles deduplication.
+
+**Step 5 — Receipt Generation**
+
+The Receipt Engine processes:
+
+- Token consumption
+- Provider pricing
+- Estimated financial cost
+- Estimated energy consumption
+- Estimated carbon emissions
+
+**Step 6 — Optimisation Analysis**
+
+The Optimisation Engine analyses usage patterns and identifies potential improvements.
+
+**Step 7 — Dashboard Visualisation**
+
+Processed information is presented through developer and organisation dashboards.
 
 ---
 
-## 📊 Dashboard Experience
+## 🌱 Environmental Impact Estimation
 
-The planned dashboard provides two perspectives:
+AI Receipt treats environmental impact as an important dimension of AI observability.
 
-### Developer Dashboard
+AI inference requires computational resources, which consume electricity and contribute to environmental impacts.
 
-- Individual AI usage
-- Task-level receipts
-- Model and token usage
-- Estimated expenditure
-- Estimated carbon footprint
-- Optimisation suggestions
-- Budget outlook
+The project aims to estimate the environmental footprint of AI requests using available information about:
 
-### Organisation Dashboard
+- Model characteristics
+- Token consumption
+- Energy estimation factors
+- Infrastructure assumptions
+- Electricity carbon intensity
 
-- Department and team usage
-- Project-level expenditure
-- Usage comparisons
-- Environmental estimates
-- Budget monitoring
-- Organisational analytics
+The general relationship is:
+
+```text
+Estimated Carbon Emissions (gCO₂e)
+
+= Estimated Energy Consumption (kWh)
+  × Carbon Intensity (gCO₂e/kWh)
+```
+
+Where available, the estimation engine can incorporate additional infrastructure and lifecycle assumptions.
+
+### Important Distinction
+
+AI Receipt reports estimated environmental impact, not directly measured energy consumption or actual emissions from an AI provider's data centre.
+
+Estimation accuracy depends on the availability and quality of underlying model and infrastructure information.
+
+---
+
+## 🛠️ Technology Stack
+
+| Component            | Technology              |
+| -------------------- | ----------------------- |
+| Frontend             | React                   |
+| Build Tool           | Vite                    |
+| Backend              | Python                  |
+| API Framework        | FastAPI                 |
+| Observability        | OpenTelemetry           |
+| Telemetry Collection | OpenTelemetry Collector |
+| Primary Database     | PostgreSQL              |
+| Vector Storage       | pgvector                |
+| Caching              | Redis                   |
+| Containerisation     | Docker                  |
+| Infrastructure       | Docker Compose          |
+
+### Why These Technologies?
+
+- **OpenTelemetry:** Vendor-neutral collection and standardisation of telemetry.
+- **FastAPI:** API development and backend processing.
+- **PostgreSQL:** Persistent storage of usage and receipt information.
+- **pgvector:** Support for similarity-based optimisation workflows.
+- **Redis:** Caching and temporary state management.
+- **React and Vite:** Interactive developer-facing dashboards.
+- **Docker Compose:** Coordinated local development infrastructure.
+
+---
+
+## 📂 Project Structure
+
+The repository is being developed towards the following structure:
+
+```text
+ai_receipt/
+│
+├── frontend/
+│   ├── src/
+│   └── package.json
+│
+├── backend/
+│   ├── app/
+│   │   ├── api/
+│   │   ├── services/
+│   │   ├── engines/
+│   │   └── models/
+│   │
+│   └── requirements.txt
+│
+├── config/
+│   └── config.yaml
+│
+├── docs/
+│   └── assets/
+│       └── ai-receipt-demo.gif
+│
+├── config.yaml
+├── docker-compose.yml
+└── README.md
+```
+
+*This represents the intended project structure; components will be added as development progresses.*
+
+---
+
+## 🚀 Development Roadmap
+
+| Phase | Development Area                      | Status      |
+| ----- | ------------------------------------- | ----------- |
+| 1     | Architecture and system design        | Completed   |
+| 2     | OpenTelemetry Collector configuration | In progress |
+| 3     | Telemetry ingestion backend           | Planned     |
+| 4     | Data normalisation and deduplication  | Planned     |
+| 5     | Receipt generation engine             | Planned     |
+| 6     | Cost estimation engine                | Planned     |
+| 7     | Environmental impact estimation       | Planned     |
+| 8     | Optimisation engine                   | Planned     |
+| 9     | Developer dashboard                   | Planned     |
+| 10    | Organisation dashboard                | Planned     |
+| 11    | Integration testing and deployment    | Planned     |
+
+---
+
+## 🔬 Engineering Challenges
+
+Some of the important engineering challenges this project addresses include:
+
+- Capturing telemetry across different AI providers.
+- Handling inconsistent telemetry formats.
+- Avoiding duplicate usage records.
+- Maintaining accurate token and cost accounting.
+- Estimating environmental impact with incomplete infrastructure data.
+- Supporting different AI integration mechanisms.
+- Identifying optimisation opportunities without interfering with normal application execution.
+- Designing a scalable architecture for individual developers and organisations.
+
+---
+
+## ⚠️ Current Limitations
+
+AI Receipt is under active development.
+
+Environmental impact calculations are estimates and depend on the availability of model and infrastructure data.
+
+Not all AI providers expose identical telemetry information. Some metrics, such as actual infrastructure energy consumption, may not be directly accessible.
+
+Platform-specific optimisation requires supported integration mechanisms and appropriate permissions.
+
+---
+
+## 🎯 Project Vision
+
+The long-term vision is to make AI usage as transparent as traditional cloud infrastructure expenditure.
+
+Developers should be able to understand not only what their AI applications do, but also what those applications cost and what environmental impact they create.
+
+**AI Receipt aims to make every AI workload accountable.**
+
+---
+
+## 👩‍💻 Contributors
+
+Developed as an engineering project exploring AI observability, sustainable computing, backend systems and intelligent optimisation.
+
+---
 
 \<p align="center">
-&#x20; \<!-- Replace with actual dashboard screenshots -->
-&#x20; \<img src="docs/assets/dashboard-overview\.png" alt="AI Receipt dashboard overview" width="800"/>
-\</p>
-
----
-
-## 🔐 Privacy and Responsible Observability
-
-AI Receipt follows a gateway-free, permission-based approach.
-
-- AI requests travel directly to their providers.
-- Prompt and response collection is opt-in where applicable.
-- Secrets and credentials must not be collected.
-- Supported integration mechanisms determine what information can be accessed.
-- Missing telemetry is represented as missing, not fabricated.
-- Cost and carbon calculations disclose their assumptions.
-- Optimisation actions require user approval where supported.
-
----
-
-## 🚀 Getting Started
-
-> Setup instructions will be updated as the team finalises the integrated implementation.
-
-### Prerequisites
-
-- Python
-- Node.js and npm
-- Docker Desktop
-- Git
-- Visual Studio Code
-- GitHub Copilot access for the integration demonstration
-
-### Clone the repository
-
-```bash
-git clone YOUR_REPOSITORY_URL
-cd AI-Receipt
-```
-
-### Start the integrated application
-
-```bash
-docker compose up --build
-```
-
-Follow the setup instructions in the relevant integration, backend and frontend directories.
-
-See [Installation Guide](docs/INSTALLATION.md) for the complete setup.
-
----
-
-## 🗺️ Roadmap
-
-- [x] Define gateway-free architecture
-- [x] Define four-member technical responsibilities
-- [ ] Configure supported GitHub Copilot telemetry
-- [ ] Set up local OpenTelemetry Collector
-- [ ] Build telemetry normalisation pipeline
-- [ ] Implement receipt generation
-- [ ] Implement cost estimation
-- [ ] Implement carbon estimation
-- [ ] Integrate optimisation recommendations
-- [ ] Build developer dashboard
-- [ ] Build organisation dashboard
-- [ ] Demonstrate an end-to-end real AI task
-- [ ] Evaluate optimisation quality and measured savings
-
----
-
-## 👥 Team
-
-AI Receipt is developed collaboratively by a four-member team.
-
-| Member   | Responsibility                               |
-| -------- | -------------------------------------------- |
-| Member 1 | GitHub Copilot Integration and OpenTelemetry |
-| Member 2 | Optimisation Engine and Algorithms           |
-| Member 3 | Backend, Database and Receipt Engine         |
-| Member 4 | React Frontend and Dashboard                 |
-
----
-
-## 📚 Documentation
-
-| Document                                       | Description                              |
-| ---------------------------------------------- | ---------------------------------------- |
-| [Architecture](docs/ARCHITECTURE.md)           | System design and component interactions |
-| [Installation](docs/INSTALLATION.md)           | Local setup instructions                 |
-| [Integrations](docs/INTEGRATIONS.md)           | Supported AI application integrations    |
-| [Telemetry](docs/TELEMETRY.md)                 | Data collection and normalisation        |
-| [Cost Calculation](docs/COST_CALCULATION.md)   | Pricing and cost estimation              |
-| [Carbon Estimation](docs/CARBON_ESTIMATION.md) | Environmental estimation methodology     |
-| [Security](docs/SECURITY.md)                   | Privacy, permissions and safeguards      |
-| [Contributing](CONTRIBUTING.md)                | Team development workflow                |
-
----
-
-## 🎯 Our Vision
-
-We believe AI usage should be as transparent as any other engineering resource.
-
-AI Receipt aims to help developers understand what their AI tasks consume, help organisations make informed decisions, and encourage more efficient AI usage.
-
-**Right model. Right prompt. Right amount of AI.**
-
----
-
-\<p align="center">
-&#x20; \<b>AI RECEIPT\</b>\<br/>
-&#x20; Understand the cost of intelligence.
+&#x20; \<b>AI Receipt — Making AI Usage Visible, Measurable and Optimisable.\</b>
 \</p>
